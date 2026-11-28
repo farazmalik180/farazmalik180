@@ -598,8 +598,8 @@
   <rect x="804" y="103" width="12" height="12" rx="2.5" fill="#006d32">
     <animate attributeName="fill" values="#006d32;#006d32;#161b22;#161b22;#006d32" keyTimes="0;0.808;0.823;0.98;1" dur="24.0s" repeatCount="indefinite"/>
   </rect>
-  <rect x="804" y="118" width="12" height="12" rx="2.5" fill="#006d32">
-    <animate attributeName="fill" values="#006d32;#006d32;#161b22;#161b22;#006d32" keyTimes="0;0.803;0.818;0.98;1" dur="24.0s" repeatCount="indefinite"/>
+  <rect x="804" y="118" width="12" height="12" rx="2.5" fill="#26a641">
+    <animate attributeName="fill" values="#26a641;#26a641;#161b22;#161b22;#26a641" keyTimes="0;0.803;0.818;0.98;1" dur="24.0s" repeatCount="indefinite"/>
   </rect>
   <line x1="75.0" y1="49.0" x2="75.0" y2="109.0" stroke="#58a6ff" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
   <line x1="75.0" y1="49.0" x2="135.0" y2="49.0" stroke="#58a6ff" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
