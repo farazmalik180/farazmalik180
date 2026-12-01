@@ -2,7 +2,7 @@
 
 I architect production-grade **Agentic AI systems**, **custom LLM architectures & GPU kernels**, **RAG pipelines**, and **Computer Vision applications** on cloud-native infrastructure—building autonomous tools that turn complex workflows into one-click experiences.
 
-![Python](./assets/python.svg?v=3) ![Triton / CUDA](./assets/triton-cuda.svg?v=3) ![LLM Pretraining](./assets/llm-pretraining.svg?v=3) ![PyTorch / CV](./assets/pytorch.svg?v=3) ![LangGraph](./assets/langgraph.svg?v=3) ![FastAPI](./assets/fastapi.svg?v=3) ![Groq LPU](./assets/groq.svg?v=3) ![AWS Cloud](./assets/aws.svg?v=3) ![Hugging Face](./assets/huggingface.svg?v=3) ![FAISS / RAG](./assets/faiss.svg?v=3) ![Docker](./assets/docker.svg?v=3) ![Streamlit](./assets/streamlit.svg?v=3)
+![Python](./assets/python.svg?v=3) ![Triton / CUDA](./assets/triton-cuda.svg?v=3) ![LLM Pretraining](./assets/llm-pretraining.svg?v=3) ![PyTorch / CV](./assets/pytorch.svg?v=3) ![LangGraph](./assets/langgraph.svg?v=3) ![FastAPI](./assets/fastapi.svg?v=3) ![Groq LPU](./assets/groq.svg?v=3) ![AWS Cloud](./assets/aws.svg?v=3) ![Hugging Face](./assets/huggingface.svg?v=3) ![FAISS / RAG](./assets/faiss.svg?v=3) ![Docker](./assets/docker.svg?v=3) ![Streamlit](./assets/streamlit.svg?v=3) ![n8n](./assets/n8n.svg?v=3)
 
 ## Let's Connect
 
