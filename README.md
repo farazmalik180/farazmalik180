@@ -31,6 +31,8 @@ I architect production-grade **Agentic AI systems**, **custom LLM architectures 
 
 ## Current Projects
 
+<p><a href="https://github.com/farazmalik180/FeedPilot"><img src="./text/feedpilot-icon.svg" align="absmiddle" /><img src="./text/feedpilot.svg" align="absmiddle" alt="FeedPilot" /></a> — Multi-agent AI Instagram Copilot built with CrewAI Flows (8 agents, 6 Flows), Groq LPU, FastAPI, Streamlit, and Official Business Login API — featuring conversational copilot chat, compliance revise loops, prompt-injection defense, and human-in-the-loop approval gates. <a href="https://farazmalik180-feedpilot-streamlit-app-3aqvwn.streamlit.app"><img src="./assets/live-badge.svg?v=3" align="absmiddle" alt="Live on Streamlit Cloud & HF" /></a></p>
+
 <p><a href="https://github.com/farazmalik180/LitLens"><img src="./text/litlens-icon.svg" align="absmiddle" /><img src="./text/litlens.svg" align="absmiddle" alt="LitLens" /></a> — Research Paper Copilot agent — PDF upload, verifiable <code>[paper_id#cN]</code> citations, Map-Reduce literature matrices, and AWS Lambda + Groq LPU inference. <a href="https://d3hktea6lg4yfr.cloudfront.net"><img src="./assets/live-badge.svg?v=3" align="absmiddle" alt="Live on AWS HTTPS & HF" /></a></p>
 
 <p><a href="https://github.com/farazmalik180/autonomous-bug-fixing-agent"><img src="./text/bugfix-icon.svg" align="absmiddle" /><img src="./text/bugfix.svg" align="absmiddle" alt="Autonomous Bug-Fixing Agent" /></a> — Self-healing Python bug-fixing agent with LangGraph, Groq LPU, Docker sandbox execution, and human-in-the-loop approval. <a href="https://d3gctx9v0f6g4u.cloudfront.net"><img src="./assets/live-badge.svg?v=3" align="absmiddle" alt="Live on AWS HTTPS" /></a></p>
